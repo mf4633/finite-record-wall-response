@@ -1,0 +1,75 @@
+R_true {'G4|mono|exp2': np.float64(11.510658), 'G4|mono|pow2': np.float64(0.019021), 'G4|nbue|exp2': 11.510993, 'G4|nbue|pow2': 0.019021, 'G15|mono|exp2': np.float64(13.464079), 'G15|mono|pow2': np.float64(0.02826), 'G15|nbue|exp2': 13.581527, 'G15|nbue|pow2': 0.028266}
+closed-form check G4 nbue exp2: 11.510993037355483
+100/1600 tasks, 67s
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+200/1600 tasks, 109s
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+300/1600 tasks, 157s
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+400/1600 tasks, 202s
+500/1600 tasks, 470s
+600/1600 tasks, 662s
+700/1600 tasks, 872s
+800/1600 tasks, 1052s
+900/1600 tasks, 1114s
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+1000/1600 tasks, 1164s
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+1100/1600 tasks, 1213s
+1200/1600 tasks, 1264s
+1300/1600 tasks, 1547s
+1400/1600 tasks, 1759s
+1500/1600 tasks, 1980s
+1600/1600 tasks, 2164s
+G15|16384|mono|0.0|exp2      cov 1.000 nosamp 0.790                useful 0.000 medS 6.21 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G15|16384|mono|0.0|pow2      cov 0.970 nosamp 0.390                useful 0.015 medS 2.67 miss_hi 0.020 miss_lo 0.010 NOVERD 0.000
+G15|16384|mono|0.05|exp2     cov 1.000 nosamp 0.960 nodelta 1.000 useful 0.000 medS 7.44 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G15|16384|mono|0.05|pow2     cov 1.000 nosamp 0.665 nodelta 0.965 useful 0.000 medS 3.52 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G15|16384|nbue|0.0|exp2      cov 0.845 nosamp 0.350                useful 0.625 medS 1.59 miss_hi 0.135 miss_lo 0.010 NOVERD 0.020
+G15|16384|nbue|0.0|pow2      cov 0.915 nosamp 0.060                useful 0.080 medS 2.35 miss_hi 0.080 miss_lo 0.005 NOVERD 0.000
+G15|16384|nbue|0.05|exp2     cov 0.970 nosamp 0.735 nodelta 0.890 useful 0.490 medS 1.99 miss_hi 0.005 miss_lo 0.010 NOVERD 0.025
+G15|16384|nbue|0.05|pow2     cov 0.995 nosamp 0.545 nodelta 0.930 useful 0.000 medS 3.16 miss_hi 0.005 miss_lo 0.000 NOVERD 0.000
+G15|65536|mono|0.0|exp2      cov 1.000 nosamp 0.925                useful 0.000 medS 5.47 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G15|65536|mono|0.0|pow2      cov 0.980 nosamp 0.520                useful 0.795 medS 1.88 miss_hi 0.000 miss_lo 0.020 NOVERD 0.000
+G15|65536|mono|0.05|exp2     cov 1.000 nosamp 0.995 nodelta 1.000 useful 0.000 medS 6.56 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G15|65536|mono|0.05|pow2     cov 1.000 nosamp 0.815 nodelta 0.960 useful 0.000 medS 2.43 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G15|65536|nbue|0.0|exp2      cov 0.935 nosamp 0.475                useful 0.795 medS 1.44 miss_hi 0.065 miss_lo 0.000 NOVERD 0.000
+G15|65536|nbue|0.0|pow2      cov 0.915 nosamp 0.155                useful 0.910 medS 1.61 miss_hi 0.085 miss_lo 0.000 NOVERD 0.000
+G15|65536|nbue|0.05|exp2     cov 1.000 nosamp 0.935 nodelta 0.955 useful 0.735 medS 1.76 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G15|65536|nbue|0.05|pow2     cov 1.000 nosamp 0.795 nodelta 0.925 useful 0.140 medS 2.13 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G4|16384|mono|0.0|exp2       cov 0.975 nosamp 0.625                useful 0.000 medS 4.74 miss_hi 0.000 miss_lo 0.025 NOVERD 0.000
+G4|16384|mono|0.0|pow2       cov 0.980 nosamp 0.410                useful 0.005 medS 2.66 miss_hi 0.010 miss_lo 0.010 NOVERD 0.000
+G4|16384|mono|0.05|exp2      cov 1.000 nosamp 0.900 nodelta 0.950 useful 0.000 medS 5.68 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G4|16384|mono|0.05|pow2      cov 1.000 nosamp 0.790 nodelta 0.970 useful 0.000 medS 3.7 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G4|16384|nbue|0.0|exp2       cov 0.945 nosamp 0.150                useful 0.890 medS 1.32 miss_hi 0.055 miss_lo 0.000 NOVERD 0.000
+G4|16384|nbue|0.0|pow2       cov 0.920 nosamp 0.065                useful 0.155 medS 2.32 miss_hi 0.065 miss_lo 0.015 NOVERD 0.000
+G4|16384|nbue|0.05|exp2      cov 0.990 nosamp 0.850 nodelta 0.940 useful 0.880 medS 1.62 miss_hi 0.005 miss_lo 0.000 NOVERD 0.005
+G4|16384|nbue|0.05|pow2      cov 0.985 nosamp 0.575 nodelta 0.930 useful 0.000 medS 3.29 miss_hi 0.015 miss_lo 0.000 NOVERD 0.000
+G4|65536|mono|0.0|exp2       cov 0.990 nosamp 0.705                useful 0.000 medS 4.29 miss_hi 0.000 miss_lo 0.010 NOVERD 0.000
+G4|65536|mono|0.0|pow2       cov 0.995 nosamp 0.560                useful 0.760 medS 1.91 miss_hi 0.000 miss_lo 0.005 NOVERD 0.000
+G4|65536|mono|0.05|exp2      cov 1.000 nosamp 0.995 nodelta 0.970 useful 0.000 medS 5.16 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G4|65536|mono|0.05|pow2      cov 1.000 nosamp 0.895 nodelta 0.950 useful 0.000 medS 2.59 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G4|65536|nbue|0.0|exp2       cov 0.940 nosamp 0.290                useful 0.935 medS 1.18 miss_hi 0.060 miss_lo 0.000 NOVERD 0.000
+G4|65536|nbue|0.0|pow2       cov 0.915 nosamp 0.135                useful 0.915 medS 1.57 miss_hi 0.075 miss_lo 0.010 NOVERD 0.000
+G4|65536|nbue|0.05|exp2      cov 1.000 nosamp 0.995 nodelta 0.955 useful 0.995 medS 1.44 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+G4|65536|nbue|0.05|pow2      cov 1.000 nosamp 0.910 nodelta 0.950 useful 0.020 medS 2.24 miss_hi 0.000 miss_lo 0.000 NOVERD 0.000
+CLAIMS {'C1': {'pooled': np.float64(0.97375), 'worst': np.float64(0.845), 'pass_': False}, 'C2': {'configs_below_80': np.int64(21), 'of': 32, 'pass_': True}, 'C3': {'drop_pp': np.float64(4.374999999999996), 'pass_': False}}

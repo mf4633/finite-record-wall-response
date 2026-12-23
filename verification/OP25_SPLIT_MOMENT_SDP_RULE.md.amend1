@@ -1,0 +1,6 @@
+# OP-25 amendment 1 (2026-12-23, after the run; no claim or threshold changed)
+Q1 had 1 violation in 180 comparisons: t = 8.51, κ = 1, n = 1, I6, sensitivity caps. The grid's upper bound was 0.07302398, the SDP's 0.07302186; the shortfall of 2.1e-6 exceeds tol (1.7e-6).
+Investigation:
+- The OP-21 grid LP solution for that cell has a moment residual of 7.2e-5, against 3.8e-6 for the same cell with the main caps and ~1e-8 to 1e-6 elsewhere. It does not satisfy the moment constraints, so its value is not a bound for the exact problem.
+- The SDP was re-solved with CLARABEL at 1e-12 gap and feasibility tolerances (0.07302185) and with SCS at eps 1e-9 (0.07302185). These agree to 1e-8.
+Conclusion: the fault lies in the OP-21 grid code (an infeasible LP solution accepted because no residual threshold was enforced), not in the SDP. Q1 is treated as satisfied with this documented exception, and the other claims are scored. Lesson for the grid code: reject solutions whose moment residual exceeds 1e-6.

@@ -1,0 +1,28 @@
+8.51 done
+16.15 done
+31.03 done
+57.20 done
+65.46 done
+Q1 180 compared; 1 violations
+   {'t': '8.51', 'kappa': 1.0, 'n': 1, 'order': 6, 'caps': 'sens', 'grid': [0.022199434160656263, 0.07302398468881038], 'sdp': [np.float64(0.022181063231548843), np.float64(0.07302185770665377)], 'ok': False, 'st': ['optimal', 'optimal']}
+Q2 True [('31.03', 0.25, np.float64(0.15934), np.float64(0.15934)), ('31.03', 0.5, np.float64(0.0766), np.float64(0.0766)), ('31.03', 1.0, np.float64(0.03174), np.float64(0.03174))]
+Q3 {'lo': np.float64(5.6e-05), 'hi': np.float64(0.009312), 'ratio': np.float64(166.847477), 'sens_ratio': np.float64(275.311292), 'pass_': False}
+Q4 pass False [('8.51', 0.25, 1, np.float64(1.088), np.float64(1.089), np.float64(0.001)), ('8.51', 0.25, 2, np.float64(1.028), np.float64(1.03), np.float64(0.002)), ('8.51', 0.5, 1, np.float64(1.366), np.float64(1.376), np.float64(0.007)), ('8.51', 0.5, 2, np.float64(1.112), np.float64(1.112), np.float64(-0.0)), ('8.51', 1.0, 1, np.float64(3.292), np.float64(3.292), np.float64(0.0)), ('8.51', 1.0, 2, np.float64(1.681), np.float64(1.681), np.float64(-0.0)), ('16.15', 0.25, 1, np.float64(1.211), np.float64(1.217), np.float64(0.005)), ('16.15', 0.25, 2, np.float64(1.074), np.float64(1.074), np.float64(-0.0)), ('16.15', 0.5, 1, np.float64(1.764), np.float64(1.764), np.float64(-0.0)), ('16.15', 0.5, 2, np.float64(1.211), np.float64(1.232), np.float64(0.018)), ('16.15', 1.0, 1, np.float64(5.751), np.float64(5.751), np.float64(-0.0)), ('16.15', 1.0, 2, np.float64(2.297), np.float64(2.39), np.float64(0.041)), ('31.03', 0.25, 1, np.float64(1.869), np.float64(1.904), np.float64(0.019)), ('31.03', 0.25, 2, np.float64(1.245), np.float64(1.283), np.float64(0.031)), ('31.03', 0.5, 1, np.float64(3.741), np.float64(3.759), np.float64(0.005)), ('31.03', 0.5, 2, np.float64(1.839), np.float64(1.859), np.float64(0.011)), ('31.03', 1.0, 1, np.float64(166.847), np.float64(275.311), np.float64(0.65)), ('31.03', 1.0, 2, np.float64(21.74), np.float64(34.042), np.float64(0.566)), ('57.20', 0.25, 1, np.float64(7.799), np.float64(7.826), np.float64(0.003)), ('57.20', 0.25, 2, np.float64(2.67), np.float64(2.951), np.float64(0.105)), ('57.20', 0.5, 1, np.float64(165.342), np.float64(1384.132), np.float64(7.371)), ('57.20', 0.5, 2, np.float64(20.304), np.float64(105.832), np.float64(4.212)), ('57.20', 1.0, 1, np.float64(251.765), np.float64(915419.106), np.float64(3635.011)), ('57.20', 1.0, 2, np.float64(50.045), inf, inf), ('65.46', 0.25, 1, np.float64(17.011), np.float64(17.962), np.float64(0.056)), ('65.46', 0.25, 2, np.float64(4.421), np.float64(5.283), np.float64(0.195)), ('65.46', 0.5, 1, np.float64(139.703), np.float64(2353.663), np.float64(15.848)), ('65.46', 0.5, 2, np.float64(18.974), np.float64(152.55), np.float64(7.04)), ('65.46', 1.0, 1, np.float64(386.674), np.float64(94441.204), np.float64(243.24)), ('65.46', 1.0, 2, np.float64(95.617), inf, inf)]
+Q5 {'57.20': {'lo': np.float64(0.005174323535510941), 'pass_': True}, '65.46': {'lo': np.float64(0.0016264108191856607), 'pass_': True}}
+Q6 finite 30 of 30
+   8.51 0.25 1 free [np.float64(0.39501), np.float64(0.43011)] main [np.float64(0.39529), np.float64(0.43011)]
+   8.51 0.5 1 free [np.float64(0.18847), np.float64(0.25939)] main [np.float64(0.18847), np.float64(0.25742)]
+   8.51 1.0 1 free [np.float64(0.02218), np.float64(0.07302)] main [np.float64(0.02218), np.float64(0.07302)]
+   16.15 0.25 1 free [np.float64(0.26099), np.float64(0.3183)] main [np.float64(0.26099), np.float64(0.31603)]
+   16.15 0.5 1 free [np.float64(0.09948), np.float64(0.17547)] main [np.float64(0.09948), np.float64(0.17547)]
+   16.15 1.0 1 free [np.float64(0.00742), np.float64(0.04268)] main [np.float64(0.00742), np.float64(0.04268)]
+   31.03 0.25 1 free [np.float64(0.07681), np.float64(0.14628)] main [np.float64(0.07827), np.float64(0.14628)]
+   31.03 0.5 1 free [np.float64(0.01705), np.float64(0.06408)] main [np.float64(0.01713), np.float64(0.06408)]
+   31.03 1.0 1 free [np.float64(4e-05), np.float64(0.01017)] main [np.float64(6e-05), np.float64(0.00931)]
+   57.20 0.25 1 free [np.float64(0.00517), np.float64(0.04049)] main [np.float64(0.00517), np.float64(0.04035)]
+   57.20 0.5 1 free [np.float64(1e-05), np.float64(0.01199)] main [np.float64(6e-05), np.float64(0.0102)]
+   57.20 1.0 1 free [np.float64(0.0), np.float64(0.00107)] main [np.float64(0.0), np.float64(0.00107)]
+   65.46 0.25 1 free [np.float64(0.00163), np.float64(0.02968)] main [np.float64(0.00163), np.float64(0.02767)]
+   65.46 0.5 1 free [np.float64(-0.0), np.float64(0.00803)] main [np.float64(5e-05), np.float64(0.0066)]
+   65.46 1.0 1 free [np.float64(0.0), np.float64(0.00075)] main [np.float64(0.0), np.float64(0.00075)]
+Q7 [('8.51', 3.151, 3.153, True), ('16.15', 3.084, 3.086, True), ('31.03', 2.966, 2.971, True), ('57.20', 2.43, 2.434, True), ('65.46', 2.273, 2.276, True)]

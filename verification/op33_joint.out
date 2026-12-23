@@ -1,0 +1,35 @@
+('G4', 16384, 20) exp2 joint false 0.000 cond 1.000 withheld 0.013 useful 0.133 | v4 false 0.053 cond 0.946 withheld 0.007 useful 0.887
+('G4', 16384, 50) exp2 joint false 0.000 cond 1.000 withheld 0.087 useful 0.003 | v4 false 0.053 cond 0.946 withheld 0.017 useful 0.767
+('G4', 65536, 20) exp2 joint false 0.000 cond 1.000 withheld 0.000 useful 0.990 | v4 false 0.037 cond 0.963 withheld 0.000 useful 0.963
+('G4', 65536, 50) exp2 joint false 0.000 cond 1.000 withheld 0.000 useful 0.513 | v4 false 0.073 cond 0.927 withheld 0.000 useful 0.907
+('G15', 16384, 20) exp2 joint false 0.000 cond 1.000 withheld 0.157 useful 0.020 | v4 false 0.110 cond 0.885 withheld 0.043 useful 0.460
+('G15', 16384, 50) exp2 joint false 0.000 cond 1.000 withheld 0.393 useful 0.000 | v4 false 0.130 cond 0.861 withheld 0.067 useful 0.360
+('G15', 65536, 20) exp2 joint false 0.000 cond 1.000 withheld 0.003 useful 0.290 | v4 false 0.047 cond 0.953 withheld 0.003 useful 0.740
+('G15', 65536, 50) exp2 joint false 0.000 cond 1.000 withheld 0.100 useful 0.053 | v4 false 0.090 cond 0.909 withheld 0.013 useful 0.547
+('W13', 16384, 20) exp2 joint false 0.000 cond 1.000 withheld 0.050 useful 0.040 | v4 false 0.057 cond 0.943 withheld 0.007 useful 0.797
+('W13', 16384, 50) exp2 joint false 0.000 cond 1.000 withheld 0.157 useful 0.000 | v4 false 0.067 cond 0.932 withheld 0.023 useful 0.633
+('W13', 65536, 20) exp2 joint false 0.000 cond 1.000 withheld 0.000 useful 0.897 | v4 false 0.033 cond 0.967 withheld 0.000 useful 0.957
+('W13', 65536, 50) exp2 joint false 0.000 cond 1.000 withheld 0.010 useful 0.200 | v4 false 0.053 cond 0.947 withheld 0.000 useful 0.860
+('E40', 16384, 20) exp2 joint false 0.000 cond 1.000 withheld 0.467 useful 0.000 | v4 false 0.147 cond 0.830 withheld 0.137 useful 0.223
+('E40', 16384, 50) exp2 joint false 0.000 cond 1.000 withheld 0.563 useful 0.000 | v4 false 0.150 cond 0.812 withheld 0.200 useful 0.090
+('E40', 65536, 20) exp2 joint false 0.000 cond 1.000 withheld 0.100 useful 0.027 | v4 false 0.067 cond 0.931 withheld 0.033 useful 0.330
+('E40', 65536, 50) exp2 joint false 0.003 cond 0.995 withheld 0.310 useful 0.003 | v4 false 0.133 cond 0.858 withheld 0.063 useful 0.227
+('G4', 16384, 20) pow2 joint false 0.000 cond 1.000 withheld 0.000 useful 0.000 | v4 false 0.067 cond 0.933 withheld 0.000 useful 0.060
+('G4', 16384, 50) pow2 joint false 0.007 cond 0.993 withheld 0.033 useful 0.000 | v4 false 0.050 cond 0.950 withheld 0.000 useful 0.000
+('G4', 65536, 20) pow2 joint false 0.003 cond 0.997 withheld 0.000 useful 0.013 | v4 false 0.050 cond 0.950 withheld 0.000 useful 0.907
+('G4', 65536, 50) pow2 joint false 0.000 cond 1.000 withheld 0.000 useful 0.000 | v4 false 0.063 cond 0.937 withheld 0.000 useful 0.293
+('G15', 16384, 20) pow2 joint false 0.017 cond 0.983 withheld 0.000 useful 0.000 | v4 false 0.080 cond 0.920 withheld 0.000 useful 0.033
+('G15', 16384, 50) pow2 joint false 0.013 cond 0.986 withheld 0.057 useful 0.000 | v4 false 0.073 cond 0.927 withheld 0.000 useful 0.000
+('G15', 65536, 20) pow2 joint false 0.000 cond 1.000 withheld 0.000 useful 0.007 | v4 false 0.037 cond 0.963 withheld 0.000 useful 0.887
+('G15', 65536, 50) pow2 joint false 0.000 cond 1.000 withheld 0.000 useful 0.000 | v4 false 0.043 cond 0.957 withheld 0.000 useful 0.200
+('W13', 16384, 20) pow2 joint false 0.007 cond 0.993 withheld 0.000 useful 0.000 | v4 false 0.077 cond 0.923 withheld 0.000 useful 0.087
+('W13', 16384, 50) pow2 joint false 0.010 cond 0.990 withheld 0.017 useful 0.000 | v4 false 0.073 cond 0.927 withheld 0.000 useful 0.000
+('W13', 65536, 20) pow2 joint false 0.003 cond 0.997 withheld 0.000 useful 0.000 | v4 false 0.043 cond 0.957 withheld 0.000 useful 0.927
+('W13', 65536, 50) pow2 joint false 0.000 cond 1.000 withheld 0.000 useful 0.000 | v4 false 0.063 cond 0.937 withheld 0.000 useful 0.310
+('E40', 16384, 20) pow2 joint false 0.000 cond 1.000 withheld 0.000 useful 0.000 | v4 false 0.070 cond 0.930 withheld 0.000 useful 0.047
+('E40', 16384, 50) pow2 joint false 0.007 cond 0.993 withheld 0.037 useful 0.000 | v4 false 0.043 cond 0.957 withheld 0.000 useful 0.000
+('E40', 65536, 20) pow2 joint false 0.003 cond 0.997 withheld 0.000 useful 0.000 | v4 false 0.033 cond 0.967 withheld 0.000 useful 0.857
+('E40', 65536, 50) pow2 joint false 0.003 cond 0.997 withheld 0.000 useful 0.000 | v4 false 0.060 cond 0.940 withheld 0.000 useful 0.190
+J1 HELD 0.016666666666666666 | J2 HELD 0.9833333333333333 | J3 FAILED 5 of 32
+not usable (<20 % correct with S<=2), joint: [(('G4', 16384, 20), 'exp2'), (('G4', 16384, 50), 'exp2'), (('G15', 16384, 20), 'exp2'), (('G15', 16384, 50), 'exp2'), (('G15', 65536, 50), 'exp2'), (('W13', 16384, 20), 'exp2'), (('W13', 16384, 50), 'exp2'), (('E40', 16384, 20), 'exp2'), (('E40', 16384, 50), 'exp2'), (('E40', 65536, 20), 'exp2'), (('E40', 65536, 50), 'exp2'), (('G4', 16384, 20), 'pow2'), (('G4', 16384, 50), 'pow2'), (('G4', 65536, 20), 'pow2'), (('G4', 65536, 50), 'pow2'), (('G15', 16384, 20), 'pow2'), (('G15', 16384, 50), 'pow2'), (('G15', 65536, 20), 'pow2'), (('G15', 65536, 50), 'pow2'), (('W13', 16384, 20), 'pow2'), (('W13', 16384, 50), 'pow2'), (('W13', 65536, 20), 'pow2'), (('W13', 65536, 50), 'pow2'), (('E40', 16384, 20), 'pow2'), (('E40', 16384, 50), 'pow2'), (('E40', 65536, 20), 'pow2'), (('E40', 65536, 50), 'pow2')]
+pooled useful joint/v4 0.0996875 0.45447916666666666 time 729

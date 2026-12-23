@@ -1,0 +1,17 @@
+('G15', 16384, 0.0, 'exp2') {'n': 200, 'same': 120, 'failopen': 48, 'failopen_miss': 6, 'miss_v3': 27, 'miss_fixed': 21}
+('G15', 16384, 0.0, 'pow2') {'n': 200, 'same': 200, 'failopen': 0, 'failopen_miss': 0, 'miss_v3': 16, 'miss_fixed': 16}
+('G15', 16384, 0.05, 'exp2') {'n': 200, 'same': 118, 'failopen': 47, 'failopen_miss': 0, 'miss_v3': 1, 'miss_fixed': 1}
+('G15', 16384, 0.05, 'pow2') {'n': 200, 'same': 200, 'failopen': 0, 'failopen_miss': 0, 'miss_v3': 1, 'miss_fixed': 1}
+('G15', 65536, 0.0, 'exp2') {'n': 200, 'same': 161, 'failopen': 7, 'failopen_miss': 0, 'miss_v3': 13, 'miss_fixed': 13}
+('G15', 65536, 0.0, 'pow2') {'n': 200, 'same': 200, 'failopen': 0, 'failopen_miss': 0, 'miss_v3': 17, 'miss_fixed': 17}
+('G15', 65536, 0.05, 'exp2') {'n': 200, 'same': 162, 'failopen': 8, 'failopen_miss': 0, 'miss_v3': 0, 'miss_fixed': 0}
+('G15', 65536, 0.05, 'pow2') {'n': 200, 'same': 200, 'failopen': 0, 'failopen_miss': 0, 'miss_v3': 0, 'miss_fixed': 0}
+('G4', 16384, 0.0, 'exp2') {'n': 200, 'same': 175, 'failopen': 9, 'failopen_miss': 0, 'miss_v3': 11, 'miss_fixed': 11}
+('G4', 16384, 0.0, 'pow2') {'n': 200, 'same': 200, 'failopen': 0, 'failopen_miss': 0, 'miss_v3': 13, 'miss_fixed': 13}
+('G4', 16384, 0.05, 'exp2') {'n': 200, 'same': 176, 'failopen': 9, 'failopen_miss': 0, 'miss_v3': 1, 'miss_fixed': 1}
+('G4', 16384, 0.05, 'pow2') {'n': 200, 'same': 200, 'failopen': 0, 'failopen_miss': 0, 'miss_v3': 3, 'miss_fixed': 3}
+('G4', 65536, 0.0, 'exp2') {'n': 200, 'same': 197, 'failopen': 0, 'failopen_miss': 0, 'miss_v3': 12, 'miss_fixed': 12}
+('G4', 65536, 0.0, 'pow2') {'n': 200, 'same': 200, 'failopen': 0, 'failopen_miss': 0, 'miss_v3': 15, 'miss_fixed': 15}
+('G4', 65536, 0.05, 'exp2') {'n': 200, 'same': 197, 'failopen': 0, 'failopen_miss': 0, 'miss_v3': 0, 'miss_fixed': 0}
+('G4', 65536, 0.05, 'pow2') {'n': 200, 'same': 200, 'failopen': 0, 'failopen_miss': 0, 'miss_v3': 0, 'miss_fixed': 0}
+TOTAL {'n': 3200, 'same': 2906, 'failopen': 128, 'failopen_miss': 6, 'miss_v3': 130, 'miss_fixed': 124}

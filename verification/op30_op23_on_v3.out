@@ -1,0 +1,14 @@
+<repo>/verification\op30_op23_on_v3.py:58: RuntimeWarning: overflow encountered in expm1
+  b = 4*m; mean_te = lambda l: 1/l - b/np.expm1(l*b); lt = brentq(lambda l: mean_te(l) - m, 1e-8, 1e3)
+T1 {'L': 1.3333333333319999, 'U': 1.3333333333346666, 'status': 'ok', 'pass_': True}
+T2 {'L': np.float64(1.7195323897984616), 'U': np.float64(1.7195323898019006), 'status': 'ok', 'pass_': True}
+T3 {'L': np.float64(0.24999999999975), 'U': np.float64(2.0625000000020624), 'status': 'ok', 'pass_': True}
+T4 {'attained': 200, 'lp_grid_inside_min_rel_margin': 2.535866442032973e-11, 'pass_': True}
+T5 {'laws_tested': 9268, 'pass_': True}
+T6 {'pass_': True}
+T7 {'unbounded_at_theta3': 'UNBOUNDED (theta*m >= 1)', 'pass_': True}
+T8 {'L': 1.3938621436988854, 'U': 1.680779636055907, 'pass_': True}
+T9 {'no_cap': ['NO VERDICT'], 'cap_below_max': ['NO VERDICT'], 'tau_ref_neg': 'EXIT: ERROR: tau_ref must be positive (got -1.0).', 'exponent_half': 'EXIT: ERROR: power exponent 0.5 < 1 is not convex; bounds do not apply.', 'sanity_good': ['INTERMEDIATE [NOT ASSESSED: sampling, discretisation]'], 'pass_': True}
+T10 {'v1_T1': [np.float64(1.3335000000000001), np.float64(1.3335000000000001)], 'v1_T2_status': 'INFEASIBLE (moments incompatible with monotone class on [0,C])', 'v1_T3_lower': np.float64(0.4375)}
+VERDICT PASS
+op23 on v3 exit 0

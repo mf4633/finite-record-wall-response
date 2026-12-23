@@ -1,0 +1,30 @@
+<repo>/verification\..\tools\robust_bounds_v3.py:140: RuntimeWarning: invalid value encountered in scalar divide
+  D=float(r(X[exc]).sum()/r(X).sum()))
+PASS review 6.1: v3 encloses exact value
+PASS review 6.1: v2 did not (defect is real)
+Power.H worst conditioned rel err 1.06e-14; enclosure misses (u >= kappa) 0 of 20000
+PASS Power.H accurate to 1e-13
+PASS uniform law always enclosed (u >= kappa)
+Power.exp_tail worst rel err 1.10e-16
+PASS Power.exp_tail accurate to 1e-12
+PASS review 6.2: v4 passed an inverted interval (defect is real)
+PASS review 6.2: v5 refuses delta < 0
+PASS refuses nan_record
+PASS refuses inf_record
+PASS refuses nan_delta
+PASS refuses inf_cap
+PASS refuses q0
+PASS refuses q1
+PASS refuses tol
+PASS refuses tolnan
+PASS refuses blocks1
+PASS refuses blocksbig
+PASS verdict names unassessed channels
+PASS delta=0 declared counts as assessed
+PASS p outside [0,1] refused
+PASS mono2 slightly infeasible moments refused (v2 clamped them)
+fuzz: 300 calls, 125 NO VERDICT
+PASS no verdict ever issued on an invalid interval
+v5 vs v4 on ordinary record: max rel diff 0.0e+00
+PASS v5 = v4 on an ordinary record (1e-9)
+23 of 23 passed

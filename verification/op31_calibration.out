@@ -1,0 +1,13 @@
+Exp    T+=0   rejected at q .9/.99/.999: 0.183 0.133 0.033 | any 0.267 | median r_max 1.06 1.06 1.04
+Exp    T+=10  rejected at q .9/.99/.999: 0.083 0.050 0.000 | any 0.083 | median r_max 1.07 1.09 1.06
+Exp    T+=50  rejected at q .9/.99/.999: 0.017 0.067 0.000 | any 0.067 | median r_max 1.00 1.04 1.08
+Gamma  T+=0   rejected at q .9/.99/.999: 0.017 0.050 0.100 | any 0.117 | median r_max 1.00 1.01 1.02
+Gamma  T+=10  rejected at q .9/.99/.999: 0.033 0.050 0.017 | any 0.050 | median r_max 1.00 1.01 1.02
+Gamma  T+=50  rejected at q .9/.99/.999: 0.000 0.000 0.000 | any 0.000 | median r_max 1.00 1.02 1.01
+LN     T+=0   rejected at q .9/.99/.999: 0.550 0.600 0.183 | any 0.683 | median r_max 1.26 1.22 1.09
+LN     T+=10  rejected at q .9/.99/.999: 0.133 0.283 0.083 | any 0.317 | median r_max 1.11 1.15 1.05
+LN     T+=50  rejected at q .9/.99/.999: 0.017 0.050 0.000 | any 0.067 | median r_max 1.01 1.09 1.03
+SE     T+=0   rejected at q .9/.99/.999: 1.000 1.000 0.133 | any 1.000 | median r_max 1.67 1.31 1.11
+SE     T+=10  rejected at q .9/.99/.999: 1.000 0.550 0.033 | any 1.000 | median r_max 1.44 1.20 1.06
+SE     T+=50  rejected at q .9/.99/.999: 0.833 0.283 0.000 | any 0.833 | median r_max 1.36 1.19 1.04
+K1 FAILED 0.1 | K2 FAILED 0.6833333333333333 | K3 FAILED 0.06666666666666667 | time 282

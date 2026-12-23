@@ -1,0 +1,43 @@
+{'G4|exp2': 11.510993037355483, 'G4|pow2': 0.019021011523154597, 'G15|exp2': 13.58152687142085, 'G15|pow2': 0.02826557059278824, 'E40|exp2': 16.600584613682738, 'E40|pow2': 0.0337277518597966, 'W13|exp2': 12.15052661701025, 'W13|pow2': 0.023690108265768034, 'L|pow2': 0.20677565119327906}
+closed forms E40 exp2 16.60058461368274 pow2 0.03372775185979659
+time 315
+('A', 'G15', 16384, 20, 0.0, 'exp2') cov 0.898 miss_hi 0.092 miss_lo 0.005 NV 0.045 S 1.91 | M0 miss_hi 0.117 NV 0.237 S 1.76
+('A', 'G15', 16384, 20, 0.0, 'pow2') cov 0.943 miss_hi 0.050 miss_lo 0.007 NV 0.000 S 2.74 | M0 miss_hi 0.090 NV 0.000 S 2.39
+('A', 'G15', 16384, 20, 0.05, 'exp2') cov 0.997 miss_hi 0.003 miss_lo 0.000 NV 0.040 S 2.37 | M0 miss_hi 0.005 NV 0.237 S 2.29
+('A', 'G15', 16384, 20, 0.05, 'pow2') cov 1.000 miss_hi 0.000 miss_lo 0.000 NV 0.000 S 3.58 | M0 miss_hi 0.005 NV 0.000 S 3.19
+('A', 'G15', 65536, 20, 0.0, 'exp2') cov 0.945 miss_hi 0.055 miss_lo 0.000 NV 0.000 S 1.54 | M0 miss_hi 0.072 NV 0.065 S 1.51
+('A', 'G15', 65536, 20, 0.0, 'pow2') cov 0.955 miss_hi 0.035 miss_lo 0.010 NV 0.000 S 1.67 | M0 miss_hi 0.060 NV 0.000 S 1.61
+('A', 'G15', 65536, 20, 0.05, 'exp2') cov 1.000 miss_hi 0.000 miss_lo 0.000 NV 0.000 S 1.83 | M0 miss_hi 0.000 NV 0.065 S 1.80
+('A', 'G15', 65536, 20, 0.05, 'pow2') cov 0.998 miss_hi 0.000 miss_lo 0.003 NV 0.000 S 2.21 | M0 miss_hi 0.000 NV 0.000 S 2.14
+('A', 'G4', 16384, 20, 0.0, 'exp2') cov 0.950 miss_hi 0.040 miss_lo 0.010 NV 0.000 S 1.38 | M0 miss_hi 0.055 NV 0.035 S 1.33
+('A', 'G4', 16384, 20, 0.0, 'pow2') cov 0.953 miss_hi 0.033 miss_lo 0.015 NV 0.000 S 2.60 | M0 miss_hi 0.065 NV 0.000 S 2.30
+('A', 'G4', 16384, 20, 0.05, 'exp2') cov 1.000 miss_hi 0.000 miss_lo 0.000 NV 0.002 S 1.66 | M0 miss_hi 0.000 NV 0.040 S 1.61
+('A', 'G4', 16384, 20, 0.05, 'pow2') cov 0.993 miss_hi 0.005 miss_lo 0.003 NV 0.000 S 3.64 | M0 miss_hi 0.007 NV 0.000 S 3.25
+('A', 'G4', 65536, 20, 0.0, 'exp2') cov 0.970 miss_hi 0.028 miss_lo 0.003 NV 0.000 S 1.19 | M0 miss_hi 0.050 NV 0.000 S 1.18
+('A', 'G4', 65536, 20, 0.0, 'pow2') cov 0.955 miss_hi 0.035 miss_lo 0.010 NV 0.000 S 1.63 | M0 miss_hi 0.050 NV 0.000 S 1.57
+('A', 'G4', 65536, 20, 0.05, 'exp2') cov 1.000 miss_hi 0.000 miss_lo 0.000 NV 0.000 S 1.46 | M0 miss_hi 0.000 NV 0.000 S 1.44
+('A', 'G4', 65536, 20, 0.05, 'pow2') cov 1.000 miss_hi 0.000 miss_lo 0.000 NV 0.000 S 2.30 | M0 miss_hi 0.000 NV 0.000 S 2.23
+('B', 'E40', 16384, 20, 0.0, 'exp2') cov 0.843 miss_hi 0.135 miss_lo 0.000 NV 0.137 S 3.15 | M0 miss_hi 0.158 NV 0.435 S 3.40
+('B', 'E40', 16384, 20, 0.0, 'pow2') cov 0.930 miss_hi 0.058 miss_lo 0.013 NV 0.000 S 2.87 | M0 miss_hi 0.090 NV 0.000 S 2.45
+('B', 'E40', 16384, 50, 0.0, 'exp2') cov 0.760 miss_hi 0.200 miss_lo 0.000 NV 0.165 S 2.89 | M0 miss_hi 0.310 NV 0.372 S 2.43
+('B', 'E40', 16384, 50, 0.0, 'pow2') cov 0.932 miss_hi 0.060 miss_lo 0.007 NV 0.000 S 4.93 | M0 miss_hi 0.165 NV 0.000 S 3.65
+('B', 'E40', 65536, 20, 0.0, 'exp2') cov 0.906 miss_hi 0.092 miss_lo 0.000 NV 0.017 S 2.46 | M0 miss_hi 0.113 NV 0.295 S 2.54
+('B', 'E40', 65536, 20, 0.0, 'pow2') cov 0.955 miss_hi 0.037 miss_lo 0.007 NV 0.000 S 1.72 | M0 miss_hi 0.072 NV 0.000 S 1.64
+('B', 'E40', 65536, 50, 0.0, 'exp2') cov 0.891 miss_hi 0.100 miss_lo 0.000 NV 0.085 S 3.01 | M0 miss_hi 0.122 NV 0.405 S 3.84
+('B', 'E40', 65536, 50, 0.0, 'pow2') cov 0.948 miss_hi 0.045 miss_lo 0.007 NV 0.000 S 2.30 | M0 miss_hi 0.072 NV 0.000 S 2.08
+('B', 'W13', 16384, 20, 0.0, 'exp2') cov 0.940 miss_hi 0.058 miss_lo 0.003 NV 0.000 S 1.48 | M0 miss_hi 0.075 NV 0.072 S 1.43
+('B', 'W13', 16384, 20, 0.0, 'pow2') cov 0.948 miss_hi 0.048 miss_lo 0.005 NV 0.000 S 2.57 | M0 miss_hi 0.090 NV 0.000 S 2.24
+('B', 'W13', 16384, 50, 0.0, 'exp2') cov 0.929 miss_hi 0.062 miss_lo 0.007 NV 0.020 S 1.73 | M0 miss_hi 0.095 NV 0.083 S 1.57
+('B', 'W13', 16384, 50, 0.0, 'pow2') cov 0.932 miss_hi 0.050 miss_lo 0.018 NV 0.000 S 4.35 | M0 miss_hi 0.107 NV 0.000 S 3.31
+('B', 'W13', 65536, 20, 0.0, 'exp2') cov 0.958 miss_hi 0.043 miss_lo 0.000 NV 0.000 S 1.26 | M0 miss_hi 0.062 NV 0.005 S 1.24
+('B', 'W13', 65536, 20, 0.0, 'pow2') cov 0.948 miss_hi 0.045 miss_lo 0.007 NV 0.000 S 1.62 | M0 miss_hi 0.080 NV 0.000 S 1.55
+('B', 'W13', 65536, 50, 0.0, 'exp2') cov 0.963 miss_hi 0.037 miss_lo 0.000 NV 0.000 S 1.38 | M0 miss_hi 0.062 NV 0.025 S 1.33
+('B', 'W13', 65536, 50, 0.0, 'pow2') cov 0.960 miss_hi 0.040 miss_lo 0.000 NV 0.000 S 2.09 | M0 miss_hi 0.070 NV 0.000 S 1.94
+('D', 'L', 16384, 20, 0.0, 'pow2') cov 0.943 miss_hi 0.052 miss_lo 0.005 NV 0.000 S 2.59 | M0 miss_hi 0.085 NV 0.000 S 2.26
+('D', 'L', 65536, 20, 0.0, 'pow2') cov 0.963 miss_hi 0.033 miss_lo 0.005 NV 0.000 S 1.64 | M0 miss_hi 0.060 NV 0.000 S 1.58
+A1 HELD [0.9723487824037707, 0.8979057591623036]
+A2 FAILED [0.8979057591623036]
+B1 FAILED [0.7604790419161677]
+B2 HELD [0.3606027987082886]
+B3 HELD [30.0]
+B4 HELD [0.04500000000000004]

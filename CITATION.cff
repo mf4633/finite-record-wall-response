@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it using the metadata below."
+title: "Code and results for: When can a finite simulation record determine a nonlinear wall response?"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/mf4633/finite-record-wall-response"
+authors:
+  - family-names: Flynn
+    given-names: Michael
+    orcid: "https://orcid.org/0009-0004-2410-7950"
+keywords: [wall shear stress, extreme events, uncertainty quantification, direct numerical simulation, confidence limits]

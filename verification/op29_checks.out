@@ -1,0 +1,26 @@
+<site-packages>\numpy\lib\_function_base_impl.py:4596: RuntimeWarning: invalid value encountered in scalar subtract
+  diff_b_a = b - a
+PASS G4 d=0.0 exp2: v4 = dev M4, LO (10.7174, 13.7419)
+PASS G4 d=0.0 pow2: v4 = dev M4, LO (0.0140721, 0.0281079)
+PASS G4 d=0.05 exp2: v4 = dev M4, LO (9.6975, 15.1871)
+PASS G4 d=0.05 pow2: v4 = dev M4, LO (0.0112578, 0.033045)
+PASS G4 mono: v4 = v3
+PASS G4 mean: v4 = v3
+PASS G15 d=0.0 exp2: v4 = dev M4, LO (11.3292, 17.1507)
+PASS G15 d=0.0 pow2: v4 = dev M4, LO (0.0201626, 0.0420345)
+PASS G15 d=0.05 exp2: v4 = dev M4, LO (10.2511, 18.9545)
+PASS G15 d=0.05 pow2: v4 = dev M4, LO (0.0170274, 0.0478398)
+PASS G15 mono: v4 = v3
+PASS G15 mean: v4 = v3
+PASS E30 d=0.0 exp2: v4 = dev M4, LO (9.2914, 11.7907)
+PASS E30 d=0.0 pow2: v4 = dev M4, LO (0.00782404, 0.019194)
+PASS E30 d=0.05 exp2: v4 = dev M4, LO (8.40721, 13.0307)
+PASS E30 d=0.05 pow2: v4 = dev M4, LO (0.00626229, 0.0226467)
+PASS E30 mono: v4 = v3
+PASS E30 mean: v4 = v3
+PASS unequal blocks nbue: LO and percentile HI = v3
+PASS unequal blocks mono_ihr: LO and percentile HI = v3
+PASS fixed u: percentile HI = v3
+PASS infinite limit <=> NO VERDICT in v4
+PASS unbounded class -> NO VERDICT
+23 of 23 passed

@@ -1,0 +1,14 @@
+G4   theta*m 0.528 N  16384 tc 20 blocks/tc  25.6 cov 0.950 [0.924, 0.969] NV 0.000
+G4   theta*m 0.528 N  65536 tc 20 blocks/tc 102.4 cov 0.970 [0.948, 0.984] NV 0.000
+W13  theta*m 0.579 N  16384 tc 20 blocks/tc  25.6 cov 0.940 [0.912, 0.961] NV 0.000
+W13  theta*m 0.579 N  16384 tc 50 blocks/tc  10.2 cov 0.929 [0.898, 0.952] NV 0.020
+W13  theta*m 0.579 N  65536 tc 20 blocks/tc 102.4 cov 0.958 [0.933, 0.975] NV 0.000
+W13  theta*m 0.579 N  65536 tc 50 blocks/tc  41.0 cov 0.963 [0.939, 0.979] NV 0.000
+G15  theta*m 0.699 N  16384 tc 20 blocks/tc  25.6 cov 0.898 [0.863, 0.926] NV 0.045
+G15  theta*m 0.699 N  65536 tc 20 blocks/tc 102.4 cov 0.945 [0.918, 0.965] NV 0.000
+E40  theta*m 0.800 N  16384 tc 20 blocks/tc  25.6 cov 0.843 [0.801, 0.880] NV 0.137
+E40  theta*m 0.800 N  16384 tc 50 blocks/tc  10.2 cov 0.760 [0.711, 0.805] NV 0.165
+E40  theta*m 0.800 N  65536 tc 20 blocks/tc 102.4 cov 0.906 [0.873, 0.933] NV 0.017
+E40  theta*m 0.800 N  65536 tc 50 blocks/tc  41.0 cov 0.891 [0.854, 0.921] NV 0.085
+pow2 min/max coverage over 16 configs 0.9299999999999999 1.0
+configs < 0.90: [['A', 'G15', 16384, 20, 0.0, 'exp2'], ['B', 'E40', 16384, 20, 0.0, 'exp2'], ['B', 'E40', 16384, 50, 0.0, 'exp2'], ['B', 'E40', 65536, 50, 0.0, 'exp2']]
