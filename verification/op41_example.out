@@ -1,0 +1,35 @@
+stations 500 steps 4000 T+=1294.8 = 1.297 h/u_tau; sd 0.4189 max 5.613
+check against Table 2 (621, 54, 320 at 40% share): 621 54 320
+
+q=0.99 u=2.284 p=0.0100 m=0.3197 [0.3020,0.3376]
+  gap 10: total 1187 mean/station 2.37 median 2.0 none 0.102
+  gap 20: total 1134 mean/station 2.27 median 2.0 none 0.102
+  gap 50: total 1057 mean/station 2.11 median 2.0 none 0.102
+  Th=1.0 pt: Theta*m=0.320 B=2.873 T=0.144 R=3.017 (direct 3.019) share 0.05 need k=8 | gap10: T+=4363 = 4.4 h/ut = 3.4 stations | gap20: T+=4567 = 4.6 h/ut = 3.5 stations | gap50: T+=4900 = 4.9 h/ut = 3.8 stations
+  Th=1.0 lo: Theta*m=0.302 B=2.873 T=0.141 R=3.013 (direct 3.019) share 0.05 need k=7 | gap10: T+=3818 = 3.8 h/ut = 2.9 stations | gap20: T+=3996 = 4.0 h/ut = 3.1 stations | gap50: T+=4287 = 4.3 h/ut = 3.3 stations
+  Th=1.0 hi: Theta*m=0.338 B=2.873 T=0.148 R=3.021 (direct 3.019) share 0.05 need k=9 | gap10: T+=4909 = 4.9 h/ut = 3.8 stations | gap20: T+=5138 = 5.1 h/ut = 4.0 stations | gap50: T+=5512 = 5.5 h/ut = 4.3 stations
+  Th=2.0 pt: Theta*m=0.639 B=10.051 T=2.670 R=12.721 (direct 13.109) share 0.21 need k=60 | gap10: T+=32725 = 32.8 h/ut = 25.3 stations | gap20: T+=34254 = 34.3 h/ut = 26.5 stations | gap50: T+=36749 = 36.8 h/ut = 28.4 stations
+  Th=2.0 lo: Theta*m=0.604 B=10.051 T=2.431 R=12.482 (direct 13.109) share 0.19 need k=46 | gap10: T+=25089 = 25.1 h/ut = 19.4 stations | gap20: T+=26261 = 26.3 h/ut = 20.3 stations | gap50: T+=28175 = 28.2 h/ut = 21.8 stations
+  Th=2.0 hi: Theta*m=0.675 B=10.051 T=2.965 R=13.016 (direct 13.109) share 0.23 need k=80 | gap10: T+=43633 = 43.7 h/ut = 33.7 stations | gap20: T+=45672 = 45.8 h/ut = 35.3 stations | gap50: T+=48999 = 49.1 h/ut = 37.8 stations
+  Th=3.0 pt: Theta*m=0.959 B=43.291 T=230.913 R=274.203 (direct 214.906) share 0.84 need k=16354 | gap10: T+=8919648 = 8937.5 h/ut = 6888.8 stations | gap20: T+=9336527 = 9355.2 h/ut = 7210.8 stations | gap50: T+=10016672 = 10036.7 h/ut = 7736.0 stations
+  Th=3.0 lo: Theta*m=0.906 B=43.291 T=100.397 R=143.688 (direct 214.906) share 0.70 need k=2438 | gap10: T+=1329711 = 1332.4 h/ut = 1027.0 stations | gap20: T+=1391858 = 1394.6 h/ut = 1075.0 stations | gap50: T+=1493252 = 1496.2 h/ut = 1153.3 stations
+  Th=3.0 hi: Theta*m=1.013 >=1 -> none
+
+q=0.95 u=1.779 p=0.0500 m=0.3142 [0.3067,0.3226]
+  gap 10: total 3606 mean/station 7.21 median 7.0 none 0.000
+  gap 20: total 3227 mean/station 6.45 median 6.0 none 0.000
+  gap 50: total 2590 mean/station 5.18 median 5.0 none 0.000
+  Th=1.0 pt: Theta*m=0.314 B=2.584 T=0.432 R=3.016 (direct 3.019) share 0.14 need k=9 | gap10: T+=1616 = 1.6 h/ut = 1.2 stations | gap20: T+=1806 = 1.8 h/ut = 1.4 stations | gap50: T+=2250 = 2.3 h/ut = 1.7 stations
+  Th=1.0 lo: Theta*m=0.307 B=2.584 T=0.427 R=3.012 (direct 3.019) share 0.14 need k=8 | gap10: T+=1436 = 1.4 h/ut = 1.1 stations | gap20: T+=1605 = 1.6 h/ut = 1.2 stations | gap50: T+=2000 = 2.0 h/ut = 1.5 stations
+  Th=1.0 hi: Theta*m=0.323 B=2.584 T=0.437 R=3.022 (direct 3.019) share 0.14 need k=9 | gap10: T+=1616 = 1.6 h/ut = 1.2 stations | gap20: T+=1806 = 1.8 h/ut = 1.4 stations | gap50: T+=2250 = 2.3 h/ut = 1.7 stations
+  Th=2.0 pt: Theta*m=0.628 B=7.933 T=4.719 R=12.652 (direct 13.109) share 0.37 need k=69 | gap10: T+=12388 = 12.4 h/ut = 9.6 stations | gap20: T+=13843 = 13.9 h/ut = 10.7 stations | gap50: T+=17247 = 17.3 h/ut = 13.3 stations
+  Th=2.0 lo: Theta*m=0.613 B=7.933 T=4.536 R=12.469 (direct 13.109) share 0.36 need k=61 | gap10: T+=10952 = 11.0 h/ut = 8.5 stations | gap20: T+=12238 = 12.3 h/ut = 9.5 stations | gap50: T+=15248 = 15.3 h/ut = 11.8 stations
+  Th=2.0 hi: Theta*m=0.645 B=7.933 T=4.941 R=12.874 (direct 13.109) share 0.38 need k=78 | gap10: T+=14004 = 14.0 h/ut = 10.8 stations | gap20: T+=15648 = 15.7 h/ut = 12.1 stations | gap50: T+=19497 = 19.5 h/ut = 15.1 stations
+  Th=3.0 pt: Theta*m=0.943 B=27.402 T=180.874 R=208.276 (direct 214.906) share 0.87 need k=8332 | gap10: T+=1495884 = 1498.9 h/ut = 1155.3 stations | gap20: T+=1671571 = 1674.9 h/ut = 1291.0 stations | gap50: T+=2082687 = 2086.9 h/ut = 1608.5 stations
+  Th=3.0 lo: Theta*m=0.920 B=27.402 T=129.974 R=157.376 (direct 214.906) share 0.83 need k=3975 | gap10: T+=713651 = 715.1 h/ut = 551.2 stations | gap20: T+=797467 = 799.1 h/ut = 615.9 stations | gap50: T+=993601 = 995.6 h/ut = 767.4 stations
+  Th=3.0 hi: Theta*m=0.968 B=27.402 T=321.085 R=348.487 (direct 214.906) share 0.92 need k=28811 | gap10: T+=5172578 = 5182.9 h/ut = 3994.9 stations | gap20: T+=5780079 = 5791.7 h/ut = 4464.1 stations | gap50: T+=7201667 = 7216.1 h/ut = 5562.0 stations
+
+mean X: station/pooled 5-95% 0.867-1.136 median 1.002 below half 0.000 above twice 0.000 max 1.21
+exp(1X): station/pooled 5-95% 0.847-1.168 median 0.994 below half 0.000 above twice 0.000 max 1.39
+exp(2X): station/pooled 5-95% 0.600-1.579 median 0.892 below half 0.002 above twice 0.018 max 11.61
+exp(3X): station/pooled 5-95% 0.133-1.398 median 0.304 below half 0.762 above twice 0.032 max 144.56

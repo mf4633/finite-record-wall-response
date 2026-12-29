@@ -7,21 +7,22 @@ Code, test criteria and saved outputs for a manuscript in preparation. The quest
 pip install -r requirements.txt
 python run_checks.py
 ```
-This takes under a minute on a desktop computer. It checks the hashes of the test criteria, recomputes the event-count tables, runs the acceptance tests of the bound code, and redraws the figures from saved results. Written for Python 3.11.
+This takes under a minute on a desktop computer. It checks the hashes of the test criteria, recomputes the event-count tables, runs the acceptance tests of the bound code, and redraws Figs. 2–5 from saved results. Written for Python 3.11.
 
 ## Where each result comes from
 Run these from `verification/` with `tools/` on `PYTHONPATH`. OP numbers are our internal test labels.
 
 | Manuscript | Script | Saved output |
 |---|---|---|
-| Tables 2 and 3, Proposition 2 values | `op34_limit.py`, `op37_tables.py` | `op34_limit.out` |
-| Dependent-record example (Section 3.2) | `op35_dependent.py 16384 50 3000` | `op35_dependent.out` |
-| Table 4, Fig. 2 | `op33_joint.py 300 <workers>` | `op33_results.json`, `op33_joint.out` |
+| Table 1, Fig. 1, Table 5 (channel example) | `op41_example.py`, `../figures/fig_record.py` (need the channel time series) | `op41_example.out`, `op41_results.json` |
+| Tables 3 and 4, Proposition 2 values | `op34_limit.py`, `op37_tables.py` | `op34_limit.out` |
+| Dependent-record example (Section 4.2) | `op35_dependent.py 16384 50 3000` | `op35_dependent.out` |
+| Table 6, Fig. 3 | `op33_joint.py 300 <workers>` | `op33_results.json`, `op33_joint.out` |
 | Earlier bootstrap versions | `op28_synth.py`, `op29_confirm.py` | `op28_results.json`, `op29_results.json` |
 | Boundary-layer truncation | `op20_blind_truncation.py`, `op20b_fixed_cap.py` | `.out` files of the same name |
 | Tail test on DNS records | `op24_shape.py` | `op24_results.json` |
-| Table 5, Fig. 3 | `op31_calibration.py run 60 <workers>` | `op31_results.json` |
-| Threshold bounds, Fig. 4 | `op25_sdp.py`, `op26_robust.py`, `op27_wall.py`, `op32_support.py` | matching `.json` and `.out` files |
+| Table 7, Fig. 4 | `op31_calibration.py run 60 <workers>` | `op31_results.json` |
+| Threshold bounds, Fig. 5 | `op25_sdp.py`, `op26_robust.py`, `op27_wall.py`, `op32_support.py` | matching `.json` and `.out` files |
 | Bound implementation | `op30_acceptance.py` | `op30_acceptance.out` |
 
 `tools/` holds the bound and interval code. `robust_bounds_v3.py`, `sufficiency_screen.py` and `capfree_limits.py` are current. OP-28 was run with `sufficiency_screen_v3.py` and OP-29 with `sufficiency_screen_v4.py`, both using `robust_bounds_v2.py`. The current code corrects input checks and a loss of precision for very small excesses.

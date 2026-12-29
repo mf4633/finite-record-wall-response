@@ -1,5 +1,5 @@
 {"title": "Code and results for: When can a finite simulation record determine a nonlinear wall response?",
- "upload_type": "software", "license": "MIT", "version": "1.0.0",
+ "upload_type": "software", "license": "MIT", "version": "1.1.0",
  "creators": [{"name": "Flynn, Michael", "orcid": "0009-0004-2410-7950", "affiliation": "Independent Researcher"}],
  "keywords": ["wall shear stress", "extreme events", "uncertainty quantification", "direct numerical simulation", "confidence limits"],
  "description": "Analysis code, test criteria fixed before each run, saved outputs and figure scripts for a study of when a finite wall-stress record determines a nonlinear mean response."}
